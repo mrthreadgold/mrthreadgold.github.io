@@ -3,3 +3,9 @@ main:
   - title: Three-Dimensional Convection in Dry Salt Lakes
     authors: Threadgold, M. R.
     pdf: https://etheses.whiterose.ac.uk/35517/1/Threadgold_MR_Mathematics_PhD_2024.pdf
+    conference: PhD thesis, University of Leeds, 2024
+
+  - title: Salt Polygons and Porous Media Convection
+    authors: Lasser, J., Nield, J. M., Ernst, M., Karius, V., Wiggs, G. F. S., <strong>Threadgold, M. R.</strong>, Beaume, C. and Goehring, L.
+    conference: Physical Review X 13, 011025 (2023)
+    pdf: https://journals.aps.org/prx/pdf/10.1103/PhysRevX.13.011025

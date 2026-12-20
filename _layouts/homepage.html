@@ -66,8 +66,9 @@
         </a>  
         {% endif %}
 
-        {% if site.cv_link %}
-        <a style="margin: 0 5px 0 0" href="{{ site.cv_link }}">
+        {% assign cv_file = site.static_files | where: "path", site.cv_link | first %}
+        {% if site.cv_link and cv_file %}
+        <a style="margin: 0 5px 0 0" href="{{ site.cv_link | relative_url }}">
           <i class="ai ai-cv" style="font-size:1.3rem;"></i>
         </a>
         {% endif %}
@@ -84,11 +85,6 @@
         </a>
         {% endif %}
 
-        {% if site.twitter %}
-        <a style="margin: 0 0 0 0" href="{{ site.twitter }}">
-          <i class="fab fa-x-twitter"></i>
-        </a>
-        {% endif %}
         </div>
         <br>
 
